@@ -14,16 +14,16 @@ Note that disabling the datapack will *not* disable the fact that the custom blo
 
 In addition to this, when the datapack is disabled, Ghast Meat, Carminite Apples, and Carminite Tools will lose their special properties. Along with all of the machines also not working. And breaking/pushing the custom blocks won't work, and just leave a weird shell of a block behind. You should probably just run `/function carminite:uninstall` before disabling.
 
-## Images
+### Images
 
-<img src="https://media.discordapp.net/attachments/761101923088334861/762144172307120138/Screenshot_2020-10-04_at_11.43.47.png" width="300" title="The reload message produced by the Carminite Blocks datapack"> 
+<img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/reload_proper.png?raw=true" width="300" title="The reload message produced by the Carminite Blocks datapack"> 
 
 *The reload message produced by the Carminite Blocks datapack*
 
-<img src="https://media.discordapp.net/attachments/761101923088334861/762146532631248936/Screenshot_2020-10-04_at_11.52.58.png" width="300" title="The reload message produced by the Carminite Blocks datapack when the resourcepack is not installed"> 
+<img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/reload_improper.png?raw=true" width="300" title="The reload message produced by the Carminite Blocks datapack when the resourcepack is not installed"> 
 
 *The reload message produced by the Carminite Blocks datapack when the resourcepack is not installed*
 
-<img src="https://media.discordapp.net/attachments/761101923088334861/762146913755070494/Screenshot_2020-10-04_at_11.54.41.png" width="300" title="The uninstall message produced by the Carminite Blocks datapack"> 
+<img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/uninstall.png?raw=true" width="300" title="The uninstall message produced by the Carminite Blocks datapack"> 
 
 *The uninstall message produced by the Carminite Blocks datapack*
