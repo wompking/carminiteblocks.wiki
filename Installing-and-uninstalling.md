@@ -14,7 +14,7 @@ Note that disabling the datapack will *not* disable the fact that the custom blo
 
 In addition to this, when the datapack is disabled, Ghast Meat, Carminite Apples, and Carminite Tools will lose their special properties. Along with all of the machines also not working. And breaking/pushing the custom blocks won't work, and just leave a weird shell of a block behind. You should probably just run `/function carminite:uninstall` before disabling.
 
-### Images
+## Images
 
 <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/reload_proper.png?raw=true" width="300" title="The reload message produced by the Carminite Blocks datapack"> 
 
