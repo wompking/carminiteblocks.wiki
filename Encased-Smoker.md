@@ -16,5 +16,5 @@ The **Encased Smoker** is a functional block that emits a column of smoke. When 
 |-|-|
 | Actual item | minecraft:dropper |
 | Actual block | minecraft:redstone_lamp |
-| CustomModelData | 550500 |
+| CustomModelData | 550500-550512 |
 | CustomItemId | carminite:encased_smoker |
