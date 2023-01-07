@@ -16,5 +16,5 @@ The **Encased Fire Jet** is a functional block that emits a jet of flame. When p
 |-|-|
 | Actual item | minecraft:dropper |
 | Actual block | minecraft:redstone_lamp |
-| CustomModelData | 550600 |
+| CustomModelData | 550600-550612 |
 | CustomItemId | carminite:encased_fire_jet |
