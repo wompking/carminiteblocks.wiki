@@ -8,7 +8,7 @@ The **Encased Smoker** is a functional block that emits a column of smoke. When 
 
 | Recipe | Input | Output |
 |--------|-------|--------|
-| <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/encased_smoker_recipe.png?raw=true" width="300" title="Encased Smoker's crafting recipe">  | <ul><li>x4 Encased Towerwood</li><li>x2 Redstone</li><li>x2 Carminite</li><li>x1 Block of Coal</li></ul> | <ul><li>x1 Encased Smoker</li></ul> |
+| <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/encased_smoker_recipe.png?raw=true" width="300" title="Encased Smoker's crafting recipe">  | <ul><li>x4 [[Encased Towerwood\|Encased Towerwood]]</li><li>x2 Redstone</li><li>x2 [[Carminite\|Carminite]]</li><li>x1 Block of Coal</li></ul> | <ul><li>x1 Encased Smoker</li></ul> |
 
 ### Stats for nerds
 
