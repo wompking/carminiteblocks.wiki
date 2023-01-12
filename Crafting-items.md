@@ -6,8 +6,4 @@ Droppers serve as the custom crafter for the Carminite Blocks datapack. Standing
 
 <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/player_sneaking_dropper.png?raw=true" width="200" title="Player sneaking on top of a dropper">
 
-*Player sneaking on top of a dropper*
-
-<img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/player_sneaking_dropper_hopper.png?raw=true" width="200" title="Player sneaking on top of a dropper, with a hopper above them">
-
-*Player sneaking on top of a dropper, with a hopper above them*
+*I don't think you need instructional images for this one, but here we are.*
