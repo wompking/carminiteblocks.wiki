@@ -16,14 +16,14 @@ In addition to this, when the datapack is disabled, Ghast Meat, Carminite Apples
 
 ## Images
 
-<img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/reload_proper.png?raw=true" width="300" title="The reload message produced by the Carminite Blocks datapack"> 
+<img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/reload_proper.png?raw=true" width="300" title="The reload message produced by the Carminite Blocks datapack."> 
 
-*The reload message produced by the Carminite Blocks datapack*
+*If you see this, everything is working fine.*
 
-<img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/reload_improper.png?raw=true" width="300" title="The reload message produced by the Carminite Blocks datapack when the resourcepack is not installed"> 
+<img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/reload_improper.png?raw=true" width="300" title="The reload message produced by the Carminite Blocks datapack when the resourcepack is not installed."> 
 
-*The reload message produced by the Carminite Blocks datapack when the resourcepack is not installed*
+*You forgot to install the resourcepack, you goof!*
 
-<img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/uninstall.png?raw=true" width="300" title="The uninstall message produced by the Carminite Blocks datapack"> 
+<img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/uninstall.png?raw=true" width="300" title="The uninstall message produced by the Carminite Blocks datapack."> 
 
-*The uninstall message produced by the Carminite Blocks datapack*
+*How DARE you uninstall this datapack?!! Am I not good enough for you?!*
