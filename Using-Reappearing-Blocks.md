@@ -4,14 +4,14 @@ When a Controller, activated by redstone, is next to a Reappearing Block, that R
 
 <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/reappearing_on_pulse.png?raw=true" width="300" title="A Reappearing Controller creating an on pulse">
 
-_A Reappearing Controller creating an on pulse_
+_When in doubt, turn it on,_
 
 
 Similarly, a Controller that is not redstone active will turn transparent Reappearing Blocks back into their solid variant via an "off pulse" state.
 
 <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/reappearing_off_pulse.png?raw=true" width="300" title="A Reappearing Controller creating an off pulse">
 
-_A Reappearing Controller creating an off pulse_
+_and off again._
 
 
 Remember that Controllers only produce pulses which propagate; they have no concept of the wider world, so to speak. This means that two Controllers connected to the same group of Reappearing Blocks will vy for control; if they have the same state, nothing will happen, but if they have different states, the group of Reappearing Blocks will pulse back and forth between the transparent and solid states.
