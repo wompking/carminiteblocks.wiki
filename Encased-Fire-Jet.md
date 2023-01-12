@@ -2,7 +2,7 @@ The **Encased Fire Jet** is a functional block that emits a jet of flame. When p
 
 <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/active_fire_jet.png?raw=true" width="300" title="An active Fire Jet, fire jet going through a block, with ruler on right-hand side for scale"> 
 
-*An active Fire Jet, fire jet going through a block, with ruler on right-hand side for scale*
+*Fwoooooooooooooooooooooooosh*
 
 ### Recipe
 
