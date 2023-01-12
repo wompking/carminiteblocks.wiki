@@ -4,26 +4,26 @@ Download the resource pack and datapack from the [releases](https://github.com/w
 
 First, unzip the resource pack and put it in your `minecraft/resourcepacks` folder. Activate it by going to the "Resource Packs" menu and moving the newly installed file to the right side.
 
-Second, unzip the datapack and put it in your `minecraft/saves/<save name>/datapacks` folder. Load up your world and type `/reload` in the console. A load message should appear; if not, make sure that the datapack is in the right folder and is enabled using the `/datapack enable` command. If you see a nonsensical message, the resourcepack hasn't loaded correctly. Make sure it's in the right folder and is activated in the resourcepacks menu.
-
-## Uninstalling
-
-First, run the command `/function carminite:uninstall`. This will remove all related scoreboards, and cause all custom blocks to break and drop their items. A removal message should appear. Remove the datapack from your datapacks folder, or alternatively just deactivate it with `/datapack disable`. Optionally, you can then now remove/deactivate the resourcepack.
-
-Note that disabling the datapack will *not* disable the fact that the custom blocks can be placed, but it will disable the fact that the custom blocks turn into actual custom blocks when placed. Instead, they will turn into droppers with barriers in them. Go figure.
-
-In addition to this, when the datapack is disabled, Ghast Meat, Carminite Apples, and Carminite Tools will lose their special properties. Along with all of the machines also not working. And breaking/pushing the custom blocks won't work, and just leave a weird shell of a block behind. You should probably just run `/function carminite:uninstall` before disabling.
-
-## Images
+Second, unzip the datapack and put it in your `minecraft/saves/<save name>/datapacks` folder. Load up your world and type `/reload` in the console. A load message should appear; if not, make sure that the datapack is in the right folder and is enabled using the `/datapack enable` command.
 
 <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/reload_proper.png?raw=true" width="300" title="The reload message produced by the Carminite Blocks datapack."> 
 
 *If you see this, everything is working fine.*
 
+If you see a nonsensical message, the resourcepack hasn't loaded correctly. Make sure it's in the right folder and is activated in the resourcepacks menu.
+
 <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/reload_improper.png?raw=true" width="300" title="The reload message produced by the Carminite Blocks datapack when the resourcepack is not installed."> 
 
 *You forgot to install the resourcepack, you goof!*
 
+## Uninstalling
+
+First, run the command `/function carminite:uninstall`. This will remove all related scoreboards, and cause all custom blocks to break and drop their items. A removal message should appear. Remove the datapack from your datapacks folder, or alternatively just deactivate it with `/datapack disable`. Optionally, you can then now remove/deactivate the resourcepack.
+
 <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/uninstall.png?raw=true" width="300" title="The uninstall message produced by the Carminite Blocks datapack."> 
 
 *How DARE you uninstall this datapack?!! Am I not good enough for you?!*
+
+Note that disabling the datapack will *not* disable the fact that the custom blocks can be placed, but it will disable the fact that the custom blocks turn into actual custom blocks when placed. Instead, they will turn into droppers with barriers in them. Go figure.
+
+In addition to this, when the datapack is disabled, Ghast Meat, Carminite Apples, and Carminite Tools will lose their special properties. Along with all of the machines also not working. And breaking/pushing the custom blocks won't work, and just leave a weird shell of a block behind. You should probably just run `/function carminite:uninstall` before disabling.
