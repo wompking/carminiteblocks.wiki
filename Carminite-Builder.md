@@ -21,7 +21,7 @@ The Builder can also break certain blocks; this is defined by the `#carminite:bu
 
 | Recipe | Input | Output |
 |--------|-------|--------|
-| <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/carminite_builder_recipe.png?raw=true" width="300" title="Carminite Builder's crafting recipe">  | <ul><li>x4 [[Encased Towerwood\|Encased Towerwood]]</li><li>x1 Dispenser</li><li>x4 [[Carminite\|Carminite]]</li></ul> | <ul><li>x1 Carminite Builder</li></ul> |
+| <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/carminite_builder_recipe.png?raw=true" width="300" title="Carminite Builder's crafting recipe">  | <ul><li>x4 [[Encased Towerwood]]</li><li>x1 Dispenser</li><li>x4 [[Carminite]]</li></ul> | <ul><li>x1 Carminite Builder</li></ul> |
 
 ### Stats for nerds
 
