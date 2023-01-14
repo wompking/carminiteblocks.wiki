@@ -8,7 +8,7 @@ The **Encased Fire Jet** is a functional block that emits a jet of flame. When p
 
 | Recipe | Input | Output |
 |--------|-------|--------|
-| <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/encased_fire_jet_recipe.png?raw=true" width="300" title="Encased Fire Jet's crafting recipe">  | <ul><li>x4 [[Encased Towerwood\|Encased Towerwood]]</li><li>x1 Redstone</li><li>x2 [[Carminite\|Carminite]]</li><li>x1 Magma Block</li><li>x1 Lava Bucket</li></ul> | <ul><li>x1 Encased Fire Jet</li></ul> |
+| <img src="https://github.com/wompking/carminiteblocks/blob/master/wiki_images/encased_fire_jet_recipe.png?raw=true" width="300" title="Encased Fire Jet's crafting recipe">  | <ul><li>x4 [[Encased Towerwood]]</li><li>x1 Redstone</li><li>x2 [[Carminite]]</li><li>x1 Magma Block</li><li>x1 Lava Bucket</li></ul> | <ul><li>x1 Encased Fire Jet</li></ul> |
 
 ### Stats for nerds
 
