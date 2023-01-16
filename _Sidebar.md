@@ -18,6 +18,7 @@
 #### Functional Blocks
 * [[Encased Smoker]]
 * [[Encased Fire Jet]]
+* [[Ghast Trap]]
 * [[Carminite Builder]]
 * [[Reappearing Block]]
 * [[Reappearing Controller]]
