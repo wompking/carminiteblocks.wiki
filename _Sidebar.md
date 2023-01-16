@@ -7,6 +7,7 @@
 ### Items
 ***
 * [[Carminite]]
+* [[Ghast Meat]]
 
 ### Blocks
 ***
